@@ -1,0 +1,12 @@
+# Typst build artifacts cache
+.typst-cache/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+
+# mise local state
+.mise.local.toml

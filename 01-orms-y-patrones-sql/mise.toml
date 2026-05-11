@@ -1,0 +1,14 @@
+[tools]
+typst = "latest"
+
+[tasks.build]
+description = "Compile the report to PDF"
+run = "typst compile report.typ report.pdf"
+
+[tasks.watch]
+description = "Watch and rebuild on save"
+run = "typst watch report.typ report.pdf"
+
+[tasks.clean]
+description = "Remove build artifacts"
+run = "rm -f report.pdf"
